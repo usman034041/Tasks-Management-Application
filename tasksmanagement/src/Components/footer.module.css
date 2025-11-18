@@ -1,0 +1,13 @@
+.footer {
+  background-color: yellow;
+  padding: 30px;
+  bottom: 0;
+  font-weight: bold;
+  font-size: 1.5em;
+  text-align: center;
+  width: 100%;
+  position: fixed;
+}
+.items {
+  margin: 50px;
+}

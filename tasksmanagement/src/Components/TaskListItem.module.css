@@ -1,0 +1,31 @@
+.taskListItems {
+  background-color: white;
+  color: #353935;
+  font-size: 20px;
+  margin: 0 auto;
+  width: 500px;
+}
+.taskListItemsName {
+  font-weight: bold;
+  padding: 20px;
+}
+.line {
+  border: 1px solid #f4f4f4;
+}
+.deleteButton {
+  float: right;
+  border: none;
+  border-radius: 4px;
+  padding: 12px 20px;
+  background-color: yellow;
+  color: white;
+  margin-top: -5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.deleteButton:hover {
+  background-color: red;
+}
+.completed {
+  text-decoration: line-through;
+}
